@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>HTTPCalloutAsyncService</members>
+        <members>HTTPCalloutAsyncServiceTest</members>
+        <members>HTTPCalloutService</members>
+        <members>HTTPCalloutServiceMock</members>
+        <members>HTTPCalloutServiceMultiMock</members>
+        <members>HTTPCalloutServiceTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>HTTPCalloutConfiguration.SFDCStopBlogs</members>
+        <name>CustomMetadata</name>
+    </types>
+    <types>
+        <members>HTTPCalloutConfiguration__mdt</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>HTTPCalloutConfiguration__mdt-HTTPCalloutConfiguration Layout</members>
+        <name>Layout</name>
+    </types>
+    <version>59.0</version>
+</Package>
